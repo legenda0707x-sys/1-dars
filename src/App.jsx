@@ -6,32 +6,32 @@ import TapModal from "./Components/TapModal";
 import ExchangeModal from "./Components/ExchangeModal";
 
 export default function App() {
-  const [CoinCount, setCoinCount] = useState(1000);
+  const [CoinCount, setCoinCount] = useState(1000000);
   const [CoinCount_add, setCoinCount_add] = useState(1);
 
-  const [tap_modal, setTap_modal] = useState(false);
-  const [exchange_modal, setExchange_modal] = useState(false);
+  const [tap_modal, setTap_modal] = useState(localStorage.getItem("Earn_per_tap") === "true" ? true : false);
+  const [exchange_modal, setExchange_modal] = useState(localStorage.getItem("Profit_per_hour") === "true" ? true : false);
 
 
-  const [lvl1_price, setlvl1_price] = useState(50);
-  const [lvl1_count, setlvl1_count] = useState(2);
+  const [lvl1_price, setlvl1_price] = useState(localStorage.getItem("lvl1_price") ? parseInt(localStorage.getItem("lvl1_price")) : 50);
+  const [lvl1_count, setlvl1_count] = useState(localStorage.getItem("lvl1_count") ? parseInt(localStorage.getItem("lvl1_count")) : 2);
 
-  const [lvl2_price, setlvl2_price] = useState(100);
-  const [lvl2_count, setlvl2_count] = useState(3);
+  const [lvl2_price, setlvl2_price] = useState(localStorage.getItem("lvl2_price") ? parseInt(localStorage.getItem("lvl2_price")) : 100);
+  const [lvl2_count, setlvl2_count] = useState(localStorage.getItem("lvl2_count") ? parseInt(localStorage.getItem("lvl2_count")) : 3);
 
-  const [lvl3_price, setlvl3_price] = useState(200);
-  const [lvl3_count, setlvl3_count] = useState(5);
+  const [lvl3_price, setlvl3_price] = useState(localStorage.getItem("lvl3_price") ? parseInt(localStorage.getItem("lvl3_price")) : 200);
+  const [lvl3_count, setlvl3_count] = useState(localStorage.getItem("lvl3_count") ? parseInt(localStorage.getItem("lvl3_count")) : 5);
 
 
 
-  const [hour_lvl1_price, sethour_lvl1_price] = useState(500);
-  const [hour_lvl1_count, sethour_lvl1_count] = useState(200);
+  const [hour_lvl1_price, sethour_lvl1_price] = useState(localStorage.getItem("hour_lvl1_price") ? parseInt(localStorage.getItem("hour_lvl1_price")) : 500);
+  const [hour_lvl1_count, sethour_lvl1_count] = useState(localStorage.getItem("hour_lvl1_count") ? parseInt(localStorage.getItem("hour_lvl1_count")) : 200);
 
-  const [hour_lvl2_price, sethour_lvl2_price] = useState(1500);
-  const [hour_lvl2_count, sethour_lvl2_count] = useState(500);
+  const [hour_lvl2_price, sethour_lvl2_price] = useState(localStorage.getItem("hour_lvl2_price") ? parseInt(localStorage.getItem("hour_lvl2_price")) : 1500);
+  const [hour_lvl2_count, sethour_lvl2_count] = useState(localStorage.getItem("hour_lvl2_count") ? parseInt(localStorage.getItem("hour_lvl2_count")) : 500);
 
-  const [hour_lvl3_price, sethour_lvl3_price] = useState(5000);
-  const [hour_lvl3_count, sethour_lvl3_count] = useState(1000);
+  const [hour_lvl3_price, sethour_lvl3_price] = useState(localStorage.getItem("hour_lvl3_price") ? parseInt(localStorage.getItem("hour_lvl3_price")) : 5000);
+  const [hour_lvl3_count, sethour_lvl3_count] = useState(localStorage.getItem("hour_lvl3_count") ? parseInt(localStorage.getItem("hour_lvl3_count")) : 1000);
 
   const [CoinHour_add, setCoinHour_add] = useState(0)
   return (
@@ -69,6 +69,7 @@ export default function App() {
               setCoinCount={setCoinCount}
               CoinCount={CoinCount}
               setCoinCount_add={setCoinCount_add}
+              CoinCount_add={CoinCount_add}
               setTap_modal={setTap_modal}
               lvl1_price={lvl1_price}
               setlvl1_price={setlvl1_price}

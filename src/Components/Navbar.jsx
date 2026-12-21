@@ -9,8 +9,10 @@ const Navbar = ({ setTap_modal, setExchange_modal, CoinCount_add, CoinHour_add }
           onClick={() => {
             if (item.title === "Earn per tap") {
               setTap_modal((e) => !e);
+              localStorage.setItem("Earn_per_tap", item.value);
             } else if (item.title === "Profit per hour") {
               setExchange_modal((e) => !e);
+              localStorage.setItem("Profit_per_hour", item.value);
             }
           }}
           key={item.id}

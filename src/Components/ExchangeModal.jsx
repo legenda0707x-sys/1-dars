@@ -30,6 +30,7 @@ function handleHourClick_lvl1() {
       setInterval(() => {
         setCoinCount((e) => e + hour_lvl1_count);
       }, 3600000);
+      localStorage.setItem("hour_lvl1_price", hour_lvl1_price);
     }else {
       alert("You don't have enough coins to upgrade.");
     }
@@ -44,6 +45,7 @@ function handleHourClick_lvl1() {
       setInterval(() => {
         setCoinCount((e) => e + hour_lvl2_count);
       }, 3600000);
+      localStorage.setItem("hour_lvl2_price", hour_lvl2_price);
     }else {
       alert("You don't have enough coins to upgrade.");
     }
@@ -58,6 +60,7 @@ function handleHourClick_lvl1() {
       setInterval(() => {
         setCoinCount((e) => e + hour_lvl3_count);
       }, 3600000);
+      localStorage.setItem("hour_lvl3_price", hour_lvl3_price);
     }else {
       alert("You don't have enough coins to upgrade.");
     }
@@ -71,7 +74,7 @@ function handleHourClick_lvl1() {
       >
         <img
           className="w-[19px] h-[19px] self-end mb-[35px]"
-          src="/closeicon.png"
+          src="/close.png"
           alt=""
         />
       </div>

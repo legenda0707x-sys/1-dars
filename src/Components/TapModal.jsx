@@ -19,11 +19,14 @@ const TapModal = ({
   setlvl3_count,
 }) => {
   function handleClick_lvl1() {
+    console.log("lvl1_price saved to localStorage:", lvl1_price);
     if (CoinCount >= lvl1_price) {
       setCoinCount((e) => e - lvl1_price);
       setlvl1_price(lvl1_price + 50);
       setlvl1_count(lvl1_count + 2);
       setCoinCount_add(lvl1_count);
+    localStorage.setItem("lvl1_price", lvl1_price);
+
     }else {
       alert("You don't have enough coins to upgrade.");
     }
@@ -35,6 +38,7 @@ const TapModal = ({
       setlvl2_price(lvl2_price + 100);
       setlvl2_count(lvl2_count + 3);
       setCoinCount_add(lvl2_count);
+      localStorage.setItem("lvl2_price", lvl2_price);
     }else {
       alert("You don't have enough coins to upgrade.");
     }
@@ -46,6 +50,7 @@ const TapModal = ({
       setlvl3_price(lvl3_price + 200);
       setlvl3_count(lvl3_count + 5);
       setCoinCount_add(lvl3_count);
+      localStorage.setItem("lvl3_price", lvl3_price);
     }else {
       alert("You don't have enough coins to upgrade.");
     }
@@ -56,7 +61,7 @@ const TapModal = ({
       <div onClick={() => setTap_modal(false)}>
         <img
           className="items-center w-[15px] h-[15px] flex justify-end ml-[203px] mb-[28px]"
-          src="/public/closeicon.png"
+          src="/public/close.png"
           alt=""
         />
       </div>
