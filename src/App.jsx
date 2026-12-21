@@ -47,7 +47,7 @@ export default function App() {
           CoinHour_add={CoinHour_add}
         />
         <div className="flex items-center justify-center gap-2 mt-[38px]">
-          <img src="/public/coin.png" alt="" />
+          <img src=" /coin.png" alt="" />
           <h1 className="text-[#FFFEFD] text-white text-[40px] font-bold">
             {" "}
             {CoinCount}
@@ -59,7 +59,7 @@ export default function App() {
         >
           <img
             className="cursor-pointer"
-            src="/public/humster_button.png"
+            src=" /humster_button.png"
             alt=""
           />
         </div>

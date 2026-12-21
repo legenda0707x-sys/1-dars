@@ -82,7 +82,7 @@ function handleHourClick_lvl1() {
         <div className="h-[64px] flex items-center px-[12px] gap-[15px]">
           <img
             className="w-[56.72711944580078px] h-[32.979705810546875px] object-contain"
-            src="/public/Exclude.png"
+            src=" /Exclude.png"
             alt=""
           />
           <div className="flex flex-col gap-[5px]">
@@ -112,7 +112,7 @@ function handleHourClick_lvl1() {
         <div className="h-[64px] flex items-center px-[12px] gap-[15px]">
           <img
             className="w-[48px] h-[48px] object-contain"
-            src="/public/image 5.png"
+            src=" /image 5.png"
             alt=""
           />
           <div className="flex flex-col gap-[5px]">
@@ -140,7 +140,7 @@ function handleHourClick_lvl1() {
         <div className="h-[64px] flex items-center px-[12px] gap-[15px]">
           <img
             className="w-[32px] h-[20px] object-contain"
-            src="/public/x10.png"
+            src=" /x10.png"
             alt=""
           />
 

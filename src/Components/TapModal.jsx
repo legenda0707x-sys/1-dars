@@ -61,7 +61,7 @@ const TapModal = ({
       <div onClick={() => setTap_modal(false)}>
         <img
           className="items-center w-[15px] h-[15px] flex justify-end ml-[203px] mb-[28px]"
-          src="/public/close.png"
+          src=" /close.png"
           alt=""
         />
       </div>
@@ -74,11 +74,11 @@ const TapModal = ({
         </h1>
         <h1 className="pr-[45px] flex items-center font-semibold text-[11px] gap-[3px] text-white">
           +{lvl1_count}{" "}
-          <img className="w-[15px] h-[15px]" src="/public/coin.png" alt="" />
+          <img className="w-[15px] h-[15px]" src=" /coin.png" alt="" />
         </h1>
         <h1 className="flex items-center font-semibold text-[11px] gap-[3px] text-white">
           -{lvl1_price}{" "}
-          <img className="w-[15px]" src="/public/coin.png" alt="" />
+          <img className="w-[15px]" src=" /coin.png" alt="" />
         </h1>
       </div>
       <div onClick={handleClick_lvl2} className="bg-[#32363C] px-[13px] py-[6px] rounded-[15px] flex justify-start items-center gap-[12px]">
@@ -86,10 +86,10 @@ const TapModal = ({
           lvl 2
         </h1>
         <h1 className="pr-[45px] flex items-center font-semibold text-[11px] gap-[3px] text-white">
-          +{lvl2_count} <img className="w-[15px] h-[15px]" src="/public/coin.png" alt="" />
+          +{lvl2_count} <img className="w-[15px] h-[15px]" src=" /coin.png" alt="" />
         </h1>
         <h1 className="flex items-center font-semibold text-[11px] gap-[3px] text-white">
-          -{lvl2_price} <img className="w-[15px]" src="/public/coin.png" alt="" />
+          -{lvl2_price} <img className="w-[15px]" src=" /coin.png" alt="" />
         </h1>
       </div>
       <div onClick={handleClick_lvl3} className="bg-[#32363C] px-[13px] py-[6px] rounded-[15px] flex justify-start items-center gap-[12px]">
@@ -97,10 +97,10 @@ const TapModal = ({
           lvl 3
         </h1>
         <h1 className="pr-[45px] flex items-center font-semibold text-[11px] gap-[3px] text-white">
-          +{lvl3_count} <img className="w-[15px] h-[15px]" src="/public/coin.png" alt="" />
+          +{lvl3_count} <img className="w-[15px] h-[15px]" src=" /coin.png" alt="" />
         </h1>
         <h1 className="flex items-center font-semibold text-[11px] gap-[3px] text-white">
-          -{lvl3_price} <img className="w-[15px]" src="/public/coin.png" alt="" />
+          -{lvl3_price} <img className="w-[15px]" src=" /coin.png" alt="" />
         </h1>
       </div>
     </div>

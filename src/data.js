@@ -36,31 +36,31 @@ export const FooterItems = [
   {
     id: 1,
     title: 'Exchange',
-    img: '/public/Union (1).png',
+    img: ' /Union (1).png',
     isActive: true,
   },
   {
     id: 2,
     title: 'Mine',
-    img: '/public/Group (1).png',
+    img: ' /Group (1).png',
     isActive: false,
   },
   {
     id: 3,
     title: 'Friends',
-    img: '/public/Group.png',
+    img: ' /Group.png',
     isActive: false,
   },
   {
     id: 4,
     title: 'Earn',
-    img: '/public/Group 8 (1).png',
+    img: ' /Group 8 (1).png',
     isActive: false,
   },
   {
     id: 5,
     title: 'Airdrop',
-    img: '/public/image 2.png',
+    img: ' /image 2.png',
     isActive: false,
   },
 ];
